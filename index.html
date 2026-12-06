@@ -17,15 +17,7 @@
         <span class="name">Chunfan Yao</span>
       </a>
 
-      <nav aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#news">News</a>
-        <a href="#research">Research</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="reading/">Reading</a>
-      </nav>
+      <nav aria-label="Primary navigation"><a href="#about">About</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#honors">Honors</a><a href="#explorations">Explorations</a><a href="reading/">Reading</a><a href="resume.pdf">CV</a></nav>
       <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
         <span aria-hidden="true">◐</span><span class="theme-label">Dark</span>
       </button>
@@ -35,8 +27,8 @@
       <section class="intro" id="top">
         <div class="intro-copy">
           <p class="role">Undergraduate researcher in artificial intelligence</p>
-          <h1>Understanding cannot be outsourced.</h1>
-          <p class="lede">I am a B.Eng. student at HKUST(GZ) and a visiting undergraduate at UC Berkeley. My work spans coding and research agents, executable verifiers, benchmark design, and graph algorithms for combinatorial optimization.</p>
+          <h1>Chunfan Yao</h1>
+          <p class="lede">I am a B.Eng. student at HKUST(GZ) and a visiting undergraduate at UC Berkeley. My research interests include coding and research agents, neuro-symbolic AI, and automated algorithm discovery, with an emphasis on rigorous evaluation.</p>
 
           <div class="links" aria-label="Contact and profile links">
             <a href="mailto:cfyao_berk@berkeley.edu">Email</a>
@@ -53,7 +45,7 @@
           </div>
           <div>
             <h2>Interests</h2>
-            <p>Reliable AI agents<br>Evaluation &amp; verification<br>Combinatorial optimization</p>
+            <p>AI agents<br>Neuro-symbolic AI<br>Algorithm discovery &amp; optimization</p>
           </div>
           <div>
             <h2>Location</h2>
@@ -64,14 +56,7 @@
 
       <nav class="page-index" aria-label="Page contents">
         <p class="page-index-title">On this page</p>
-        <div class="page-index-links">
-          <a href="#about"><span>01</span>About</a>
-          <a href="#news"><span>02</span>News</a>
-          <a href="#research"><span>03</span>Research</a>
-          <a href="#experience"><span>04</span>Experience</a>
-          <a href="#projects"><span>05</span>Projects</a>
-          <a href="#education"><span>06</span>Education</a>
-        </div>
+        <div class="page-index-links"><a href="#about"><span>01</span>About</a><a href="#publications"><span>02</span>Publications</a><a href="#research"><span>03</span>Research</a><a href="#experience"><span>04</span>Experience</a><a href="#projects"><span>05</span>Projects</a><a href="#honors"><span>06</span>Honors</a><a href="#competitions"><span>07</span>Competitions</a><a href="#explorations"><span>08</span>Explorations</a><a href="#education"><span>09</span>Education</a><a href="#news"><span>10</span>News</a></div>
       </nav>
 
       <section id="about">
@@ -79,7 +64,7 @@
         <div class="section-content prose">
           <p>My research begins with a simple question: when an AI system proposes code, a mathematical construction, or a research result, what evidence should make us trust it?</p>
           <p>I build evaluation environments and independent checks for reasoning-heavy tasks. In one line of work, I develop runners, certificate-based verifiers, and reproducible evaluation infrastructure for language models finding logical errors in combinatorial reductions. In another, I use graph search and tensor-based certification to study optimization gadgets for Rydberg-atom arrays.</p>
-          <p>I am particularly interested in software agents, research agents, benchmark reliability, and formal methods. I enjoy projects where theoretical structure and careful engineering reinforce one another.</p>
+          <p>I am particularly interested in coding and research agents, neuro-symbolic methods, algorithm discovery, and reproducible evaluation. I enjoy projects where theoretical structure and careful engineering reinforce one another.</p>
         </div>
       </section>
 
@@ -93,8 +78,9 @@
         </div>
       </section>
 
+      <section id="publications"><div class="section-label"><h2>Publications &amp; preprints</h2></div><div class="section-content entries compact"><p>Publications and preprint links will be listed here when available.</p></div></section>
       <section id="research">
-        <div class="section-label"><h2>Research</h2></div>
+        <div class="section-label"><h2>Ongoing research</h2></div>
         <div class="section-content">
           <div class="research-tools">
             <div class="research-tool-group" aria-label="Filter research by topic">
@@ -106,11 +92,11 @@
             </div>
             <div class="research-tool-group" aria-label="Sort research by time">
               <span>Order</span>
-              <button type="button" data-research-sort="asc" aria-pressed="true">Earliest first</button>
-              <button type="button" data-research-sort="desc" aria-pressed="false">Latest first</button>
+              <button type="button" data-research-sort="asc" aria-pressed="false">Earliest first</button>
+              <button type="button" data-research-sort="desc" aria-pressed="true">Latest first</button>
             </div>
           </div>
-          <div class="entries" id="research-list" aria-live="polite">
+          <div class="entries" id="research-list" aria-live="polite"><article class="entry" data-topics="agents optimization" data-sequence="5"><div class="entry-heading"><h3>Tensor Network Heuristic Discovery</h3><span>2026–present</span></div><p class="meta">Automated algorithm discovery · Ongoing</p><p>I adapt OpenEvolve to investigate whether coding agents can discover reusable contraction and slicing algorithms under fixed planning and memory budgets. The public research snapshot includes independent scoring, development datasets, and reproducible experimental records; generalization remains under investigation.</p><p><a class="inline-link" href="https://github.com/Ferrari-72/tensor-network-heuristic-discovery" target="_blank" rel="noopener">Research repository ↗</a> · <a class="inline-link" href="https://github.com/Ferrari-72/tensor-network-heuristic-discovery/tree/main/openevolve" target="_blank" rel="noopener">OpenEvolve fork ↗</a> · <a class="inline-link" href="https://github.com/Ferrari-72/evolved-contraction-paths" target="_blank" rel="noopener">Earlier experiments ↗</a></p><ul class="tags"><li>OpenEvolve</li><li>Tensor networks</li><li>Algorithm discovery</li></ul></article><article class="entry" data-topics="agents verification" data-sequence="4"><div class="entry-heading"><h3>Neuro-Symbolic Annotation</h3><span>2026–present</span></div><p class="meta">Structured annotation · Ongoing</p><p>I investigate whether decomposing annotation guidelines into semantic predicates and executable symbolic rules improves annotation reliability. Current work compares direct model labeling with structured reasoning and deterministic rule execution.</p><p>Code currently private; access subject to availability.</p><ul class="tags"><li>Neuro-symbolic AI</li><li>Data annotation</li><li>Evaluation</li></ul></article>
           <article class="entry" data-topics="agents verification" data-sequence="3">
             <div class="entry-heading">
               <h3>AutoResearch for Reduction-Rule Discovery</h3>
@@ -122,26 +108,7 @@
             <ul class="tags" aria-label="Topics"><li>Research agents</li><li>Independent verification</li><li>Combinatorial reductions</li></ul>
           </article>
 
-          <article class="entry" data-topics="agents verification" data-sequence="2">
-            <div class="entry-heading">
-              <h3>LLM Combinatorial Reasoning Benchmark</h3>
-              <span>2025–2026</span>
-            </div>
-            <p class="meta">Prof. Jinguo Liu's group · HKUST(GZ)</p>
-            <div class="entry-layout">
-              <div class="entry-copy">
-                <p>I developed early SWE-style and mini-SWE-agent runners for evaluating language models on subtle logical bugs in problem reductions. My work included a common agent interface, concurrent execution, trajectory archiving, certificate-based checks through the <code>pred</code> verifier, and cost-normalized metrics. Early results helped motivate the shift from bug-finding alone toward automated research.</p>
-                <p><a class="inline-link" href="https://github.com/CodingThrust/problem-reductions-benchmark" target="_blank" rel="noopener">Project repository ↗</a></p>
-                <ul class="tags" aria-label="Topics"><li>LLM evaluation</li><li>Agent environments</li><li>Executable verifiers</li></ul>
-              </div>
-              <figure class="project-visual">
-                <a href="assets/projects/benchmark-verification.png" target="_blank" rel="noopener" aria-label="Open the benchmark verification diagram at full size">
-                  <img src="assets/projects/benchmark-verification.png" width="1400" height="1120" loading="lazy" decoding="async" alt="Diagram showing how direct and reduced solutions are independently compared to identify invalid problem reductions.">
-                </a>
-                <figcaption>Independent verification of candidate reduction bugs. Open for full size.</figcaption>
-              </figure>
-            </div>
-          </article>
+          
 
           <article class="entry" data-topics="verification optimization" data-sequence="1">
             <div class="entry-heading">
@@ -160,7 +127,26 @@
 
       <section id="experience">
         <div class="section-label"><h2>Experience</h2></div>
-        <div class="section-content entries compact">
+        <div class="section-content entries compact"><h3>Research experience</h3><article class="entry" data-topics="agents verification" data-sequence="2">
+            <div class="entry-heading">
+              <h3>LLM Combinatorial Reasoning Benchmark</h3>
+              <span>2025–2026</span>
+            </div>
+            <p class="meta">Prof. Jinguo Liu's group · HKUST(GZ)</p>
+            <div class="entry-layout">
+              <div class="entry-copy">
+                <p>I developed early SWE-style and mini-SWE-agent runners for evaluating language models on subtle logical bugs in problem reductions. My work included a common agent interface, concurrent execution, trajectory archiving, certificate-based checks through the <code>pred</code> verifier, and cost-normalized metrics. Early results helped motivate the shift from bug-finding alone toward automated research.</p>
+                <p><a class="inline-link" href="https://github.com/CodingThrust/problem-reductions-benchmark" target="_blank" rel="noopener">Project repository ↗</a></p>
+                <ul class="tags" aria-label="Topics"><li>LLM evaluation</li><li>Agent environments</li><li>Executable verifiers</li></ul>
+              </div>
+              <figure class="project-visual">
+                <a href="assets/projects/benchmark-verification.png" target="_blank" rel="noopener" aria-label="Open the benchmark verification diagram at full size">
+                  <img src="assets/projects/benchmark-verification.png" width="1400" height="1120" loading="lazy" decoding="async" alt="Diagram showing how direct and reduced solutions are independently compared to identify invalid problem reductions.">
+                </a>
+                <figcaption>Independent verification of candidate reduction bugs. Open for full size.</figcaption>
+              </figure>
+            </div>
+          </article><h3>Industry experience</h3>
           <article class="entry">
             <div class="entry-heading">
               <h3>Solutions Engineer Intern</h3>
@@ -175,11 +161,6 @@
       <section id="projects">
         <div class="section-label"><h2>Selected projects</h2></div>
         <div class="section-content entries compact">
-          <article class="entry">
-            <div class="entry-heading"><h3>Tensor-Network Contraction-Path Discovery</h3><span>2026–present</span></div>
-            <p>I am building a reproducible experiment to test whether a coding agent can discover reusable contraction-path search algorithms. The workflow separates development cases from final and transfer evaluation, checks candidate paths independently, and records the evidence needed to interpret both improvements and failures. The registered real-model study is pending; local workflow checks are not performance results.</p>
-            <p><a class="inline-link" href="https://github.com/Ferrari-72/agent-for-R" target="_blank" rel="noopener">Project repository ↗</a></p>
-          </article>
           <article class="entry">
             <div class="entry-heading"><h3>F5-TTS: Few-Shot Mandarin Voice Cloning</h3><span>2025</span></div>
             <div class="entry-layout entry-layout--audio">
@@ -210,7 +191,7 @@
         </div>
       </section>
 
-      <section id="education">
+      <section id="honors"><div class="section-label"><h2>Honors &amp; awards</h2></div><div class="section-content entries compact"><article class="entry"><div class="entry-heading"><h3>Undergraduate Full Tuition Scholarship</h3><span>HKUST(GZ)</span></div><p>Full tuition scholarship for undergraduate study.</p></article><article class="entry"><div class="entry-heading"><h3>Wukong Cup — Third Prize</h3><span>Quantum computing</span></div><p>Third prize in the Wukong Cup quantum computing competition (悟空杯).</p></article></div></section><section id="competitions"><div class="section-label"><h2>Competitions</h2></div><div class="section-content entries compact"><article class="entry"><div class="entry-heading"><h3>SHEIN Competition</h3><span>2026</span></div><p>Competition participant.</p></article></div></section><section id="explorations"><div class="section-label"><h2>Ideas That Didn't Work</h2></div><div class="section-content entries compact"><article class="entry"><div class="entry-heading"><h3>HAIscope</h3><span>2026</span></div><p>An exploration of human-supervised multi-model annotation and iterative guideline revision. The approach did not meet my research expectations; the exploratory implementation and pilot documentation are retained for reference.</p><p><a class="inline-link" href="https://github.com/Ferrari-72/HAIscope" target="_blank" rel="noopener">Project repository ↗</a></p></article></div></section><section id="education">
         <div class="section-label"><h2>Education</h2></div>
         <div class="section-content entries compact">
           <article class="entry">
@@ -234,7 +215,7 @@
 
     <footer>
       <p>© 2026 Chunfan Yao.</p>
-      <p>Last updated October 2026.</p>
+      <p>Last updated December 2026.</p>
     </footer>
   </div>
   <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
