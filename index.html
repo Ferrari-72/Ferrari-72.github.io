@@ -17,7 +17,7 @@
         <span class="name">Chunfan Yao</span>
       </a>
 
-      <nav aria-label="Primary navigation"><a href="#about">About</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#honors">Honors</a><a href="#explorations">Explorations</a><a href="reading/">Reading</a><a href="resume.pdf">CV</a></nav>
+      <nav aria-label="Primary navigation"><a href="#about">About</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#experience-projects">Experience & Projects</a><a href="reading/">Notes</a><a href="resume.pdf">CV</a></nav>
       <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
         <span aria-hidden="true">◐</span><span class="theme-label">Dark</span>
       </button>
@@ -25,33 +25,46 @@
 
     <main id="main">
       <section class="intro" id="top">
-        <div class="intro-copy">
-          <p class="role">Undergraduate researcher in artificial intelligence</p>
-          <h1>Chunfan Yao</h1>
-          <p class="lede">I am a B.Eng. student at HKUST(GZ) and a visiting undergraduate at UC Berkeley. My research interests include coding and research agents, neuro-symbolic AI, and automated algorithm discovery, with an emphasis on rigorous evaluation.</p>
-
-          <div class="links" aria-label="Contact and profile links">
-            <a href="mailto:cfyao_berk@berkeley.edu">Email</a>
-            <a href="https://github.com/Ferrari-72" target="_blank" rel="noopener">GitHub</a>
-            <a href="resume.pdf" target="_blank" rel="noopener">CV</a>
-            <a href="reading/">Reading</a>
+        <div class="intro-layout">
+          <div class="avatar-section">
+            <div class="avatar-container">
+              <img src="assets/avatar.png" alt="Chunfan Yao" class="avatar-image">
+              <div class="avatar-ring"></div>
+            </div>
           </div>
+
+          <div class="intro-copy">
+            <p class="role">Undergraduate researcher in artificial intelligence</p>
+            <h1>Chunfan Yao</h1>
+            <p class="lede">I am a B.Eng. student at HKUST(GZ) and a visiting undergraduate at UC Berkeley. My research interests include coding and research agents, neuro-symbolic AI, and automated algorithm discovery, with an emphasis on rigorous evaluation.</p>
+
+            <div class="links" aria-label="Contact and profile links">
+              <a href="mailto:cfyao_berk@berkeley.edu">Email</a>
+              <a href="https://github.com/Ferrari-72" target="_blank" rel="noopener">GitHub</a>
+              <a href="resume.pdf" target="_blank" rel="noopener">CV</a>
+              <a href="reading/">Reading</a>
+            </div>
+          </div>
+
+          <aside class="details" aria-label="Current affiliations and interests">
+            <div>
+              <h2>Affiliations</h2>
+              <p>HKUST(GZ)<br>UC Berkeley, Fall 2026</p>
+            </div>
+            <div>
+              <h2>Interests</h2>
+              <p>AI agents<br>AI4Science</p>
+            </div>
+            <div>
+              <h2>Honors</h2>
+              <p>Full Tuition Scholarship<br>HKUST(GZ)</p>
+            </div>
+            <div>
+              <h2>Location</h2>
+              <p>Berkeley, California<br>Guangzhou, China</p>
+            </div>
+          </aside>
         </div>
-
-        <aside class="details" aria-label="Current affiliations and interests">
-          <div>
-            <h2>Affiliations</h2>
-            <p>HKUST(GZ)<br>UC Berkeley, Fall 2026</p>
-          </div>
-          <div>
-            <h2>Interests</h2>
-            <p>AI agents<br>Neuro-symbolic AI<br>Algorithm discovery &amp; optimization</p>
-          </div>
-          <div>
-            <h2>Location</h2>
-            <p>Berkeley, California<br>Guangzhou, China</p>
-          </div>
-        </aside>
       </section>
 
       <nav class="page-index" aria-label="Page contents">
@@ -125,73 +138,116 @@
         </div>
       </section>
 
-      <section id="experience">
-        <div class="section-label"><h2>Experience</h2></div>
-        <div class="section-content entries compact"><h3>Research experience</h3><article class="entry" data-topics="agents verification" data-sequence="2">
-            <div class="entry-heading">
+      <section id=”experience-projects”>
+        <div class=”section-label”><h2>Experience &amp; Projects</h2></div>
+        <div class=”section-content entries”>
+
+          <h3 class=”subsection-title”>Industry Experience</h3>
+          <article class=”entry”>
+            <div class=”entry-heading”>
+              <h3>Solutions Engineer Intern</h3>
+              <span>Jun–Jul 2026</span>
+            </div>
+            <p class=”meta”>Hikvision · Hangzhou, China</p>
+            <p>Supported pre-sales work for public-safety and smart-city deployments. I helped translate client requirements into system architectures, integration documents, and demonstrations of production video-analysis systems.</p>
+          </article>
+
+          <h3 class=”subsection-title”>Research Infrastructure &amp; Benchmarks</h3>
+          <article class=”entry”>
+            <div class=”entry-heading”>
               <h3>LLM Combinatorial Reasoning Benchmark</h3>
               <span>2025–2026</span>
             </div>
-            <p class="meta">Prof. Jinguo Liu's group · HKUST(GZ)</p>
-            <div class="entry-layout">
-              <div class="entry-copy">
+            <p class=”meta”>Agent Evaluation · Benchmark · HKUST(GZ)</p>
+            <div class=”entry-layout”>
+              <div class=”entry-copy”>
                 <p>I developed early SWE-style and mini-SWE-agent runners for evaluating language models on subtle logical bugs in problem reductions. My work included a common agent interface, concurrent execution, trajectory archiving, certificate-based checks through the <code>pred</code> verifier, and cost-normalized metrics. Early results helped motivate the shift from bug-finding alone toward automated research.</p>
-                <p><a class="inline-link" href="https://github.com/CodingThrust/problem-reductions-benchmark" target="_blank" rel="noopener">Project repository ↗</a></p>
-                <ul class="tags" aria-label="Topics"><li>LLM evaluation</li><li>Agent environments</li><li>Executable verifiers</li></ul>
+                <p><a class=”inline-link” href=”https://github.com/CodingThrust/problem-reductions-benchmark” target=”_blank” rel=”noopener”>Project repository ↗</a></p>
+                <ul class=”tags” aria-label=”Topics”><li>LLM evaluation</li><li>Agent environments</li><li>Executable verifiers</li></ul>
               </div>
-              <figure class="project-visual">
-                <a href="assets/projects/benchmark-verification.png" target="_blank" rel="noopener" aria-label="Open the benchmark verification diagram at full size">
-                  <img src="assets/projects/benchmark-verification.png" width="1400" height="1120" loading="lazy" decoding="async" alt="Diagram showing how direct and reduced solutions are independently compared to identify invalid problem reductions.">
+              <figure class=”project-visual”>
+                <a href=”assets/projects/benchmark-verification.png” target=”_blank” rel=”noopener” aria-label=”Open the benchmark verification diagram at full size”>
+                  <img src=”assets/projects/benchmark-verification.png” width=”1400” height=”1120” loading=”lazy” decoding=”async” alt=”Diagram showing how direct and reduced solutions are independently compared to identify invalid problem reductions.”>
                 </a>
                 <figcaption>Independent verification of candidate reduction bugs. Open for full size.</figcaption>
               </figure>
             </div>
-          </article><h3>Industry experience</h3>
-          <article class="entry">
-            <div class="entry-heading">
-              <h3>Solutions Engineer Intern</h3>
-              <span>Jun–Jul 2026</span>
-            </div>
-            <p class="meta">Hikvision · Hangzhou, China</p>
-            <p>Supported pre-sales work for public-safety and smart-city deployments. I helped translate client requirements into system architectures, integration documents, and demonstrations of production video-analysis systems.</p>
           </article>
-        </div>
-      </section>
 
-      <section id="projects">
-        <div class="section-label"><h2>Selected projects</h2></div>
-        <div class="section-content entries compact">
-          <article class="entry">
-            <div class="entry-heading"><h3>F5-TTS: Few-Shot Mandarin Voice Cloning</h3><span>2025</span></div>
-            <div class="entry-layout entry-layout--audio">
-              <div class="entry-copy">
+          <h3 class=”subsection-title”>Exploratory Research</h3>
+          <article class=”entry”>
+            <div class=”entry-heading”>
+              <h3>AutoResearch for Reduction-Rule Discovery</h3>
+              <span>2026–present</span>
+            </div>
+            <p class=”meta”>Automated research workflow · HKUST(GZ)</p>
+            <p>I work on the problem-finding component of an automated research workflow for discovering combinatorial reduction rules. The system makes candidate mappings explicit through polynomial-time contracts, preserves counterexamples across propose–test–diagnose rounds, and separates generation from independent verification. It has produced 33 candidate rules so far; the project remains in progress and is not yet fully public.</p>
+            <p><a class=”inline-link” href=”https://ferrari-72.github.io/reduction-impact-atlas/?v=2cd3712e” target=”_blank” rel=”noopener”>Reduction Impact Atlas ↗</a> <span aria-hidden=”true”>·</span> <a class=”inline-link” href=”https://github.com/Ferrari-72/Ferrari-72.github.io/tree/main/reduction-impact-atlas/source” target=”_blank” rel=”noopener”>Source code ↗</a> · Explore provisional reachability estimates for open reduction questions.</p>
+            <ul class=”tags” aria-label=”Topics”><li>Research agents</li><li>Independent verification</li><li>Combinatorial reductions</li></ul>
+          </article>
+
+          <article class=”entry”>
+            <div class=”entry-heading”>
+              <h3>HAIscope</h3>
+              <span>2026</span>
+            </div>
+            <p class=”meta”>Multi-model annotation exploration</p>
+            <p>An exploration of human-supervised multi-model annotation and iterative guideline revision. The approach did not meet my research expectations; the exploratory implementation and pilot documentation are retained for reference.</p>
+            <p><a class=”inline-link” href=”https://github.com/Ferrari-72/HAIscope” target=”_blank” rel=”noopener”>Project repository ↗</a></p>
+          </article>
+
+          <h3 class=”subsection-title”>Engineering &amp; Competitions</h3>
+          <article class=”entry”>
+            <div class=”entry-heading”>
+              <h3>Wukong Cup — Third Prize</h3>
+              <span>2025</span>
+            </div>
+            <p class=”meta”>Quantum computing competition (悟空杯)</p>
+            <p>Third prize in the Wukong Cup quantum computing competition.</p>
+          </article>
+
+          <article class=”entry”>
+            <div class=”entry-heading”>
+              <h3>SHEIN Competition</h3>
+              <span>2026</span>
+            </div>
+            <p class=”meta”>Competition project</p>
+            <p>Competition participant. Code not publicly available.</p>
+          </article>
+
+          <article class=”entry”>
+            <div class=”entry-heading”><h3>F5-TTS: Few-Shot Mandarin Voice Cloning</h3><span>2025</span></div>
+            <p class=”meta”>Model fine-tuning · Speech generation</p>
+            <div class=”entry-layout entry-layout--audio”>
+              <div class=”entry-copy”>
                 <p>Built an end-to-end workflow covering transcription of 220 audio files, LoRA adaptation, inference-parameter search, and multi-metric speech-quality evaluation. Diagnosed a critical vocabulary-configuration mismatch and packaged batch inference in a small desktop interface.</p>
-                <p><a class="inline-link" href="https://github.com/Ferrari-72/F5TTS-Child-Voice-Finetune" target="_blank" rel="noopener">Project repository ↗</a> <span aria-hidden="true">·</span> <a class="inline-link" href="https://ferrari-72.github.io/F5TTS-Child-Voice-Finetune/" target="_blank" rel="noopener">Full audio comparison ↗</a></p>
+                <p><a class=”inline-link” href=”https://github.com/Ferrari-72/F5TTS-Child-Voice-Finetune” target=”_blank” rel=”noopener”>Project repository ↗</a> <span aria-hidden=”true”>·</span> <a class=”inline-link” href=”https://ferrari-72.github.io/F5TTS-Child-Voice-Finetune/” target=”_blank” rel=”noopener”>Full audio comparison ↗</a></p>
               </div>
-              <div class="audio-demo" data-audio-switcher>
-                <div class="audio-demo-label">
+              <div class=”audio-demo” data-audio-switcher>
+                <div class=”audio-demo-label”>
                   <span data-audio-status>Synthetic comparison · fine-tuned</span>
-                  <strong lang="zh-CN">“好久不见，最近怎么样？”</strong>
+                  <strong lang=”zh-CN”>”好久不见，最近怎么样？”</strong>
                 </div>
-                <div class="audio-variant-switch" role="group" aria-label="Choose and play an F5-TTS model sample">
-                  <button type="button" data-audio-src="assets/audio/f5tts-pretrained-demo.wav" data-audio-name="Pretrained" aria-pressed="false">▶ Pretrained</button>
-                  <button type="button" data-audio-src="assets/audio/f5tts-mandarin-demo.wav" data-audio-name="Fine-tuned" aria-pressed="true">▶ Fine-tuned</button>
+                <div class=”audio-variant-switch” role=”group” aria-label=”Choose and play an F5-TTS model sample”>
+                  <button type=”button” data-audio-src=”assets/audio/f5tts-pretrained-demo.wav” data-audio-name=”Pretrained” aria-pressed=”false”>▶ Pretrained</button>
+                  <button type=”button” data-audio-src=”assets/audio/f5tts-mandarin-demo.wav” data-audio-name=”Fine-tuned” aria-pressed=”true”>▶ Fine-tuned</button>
                 </div>
-                <audio controls preload="metadata" aria-label="F5-TTS synthesized Mandarin speech sample">
-                  <source src="assets/audio/f5tts-mandarin-demo.wav" type="audio/wav">
+                <audio controls preload=”metadata” aria-label=”F5-TTS synthesized Mandarin speech sample”>
+                  <source src=”assets/audio/f5tts-mandarin-demo.wav” type=”audio/wav”>
                   Your browser does not support embedded audio.
                 </audio>
               </div>
             </div>
           </article>
-          <article class="entry">
-            <div class="entry-heading"><h3>CausVid Reproduction</h3><span>2025</span></div>
+
+          <article class=”entry”>
+            <div class=”entry-heading”><h3>CausVid Reproduction</h3><span>2025</span></div>
+            <p class=”meta”>Video generation · Paper reproduction</p>
             <p>Reproduced a causal video-diffusion distillation workflow and explored streaming generation, video-to-video transfer, and dynamic prompting. The project strengthened my practice of reconstructing a method from a paper, checking key claims, and documenting limitations.</p>
           </article>
+
         </div>
       </section>
-
-      <section id="honors"><div class="section-label"><h2>Honors &amp; awards</h2></div><div class="section-content entries compact"><article class="entry"><div class="entry-heading"><h3>Undergraduate Full Tuition Scholarship</h3><span>HKUST(GZ)</span></div><p>Full tuition scholarship for undergraduate study.</p></article><article class="entry"><div class="entry-heading"><h3>Wukong Cup — Third Prize</h3><span>Quantum computing</span></div><p>Third prize in the Wukong Cup quantum computing competition (悟空杯).</p></article></div></section><section id="competitions"><div class="section-label"><h2>Competitions</h2></div><div class="section-content entries compact"><article class="entry"><div class="entry-heading"><h3>SHEIN Competition</h3><span>2026</span></div><p>Competition participant.</p></article></div></section><section id="explorations"><div class="section-label"><h2>Ideas That Didn't Work</h2></div><div class="section-content entries compact"><article class="entry"><div class="entry-heading"><h3>HAIscope</h3><span>2026</span></div><p>An exploration of human-supervised multi-model annotation and iterative guideline revision. The approach did not meet my research expectations; the exploratory implementation and pilot documentation are retained for reference.</p><p><a class="inline-link" href="https://github.com/Ferrari-72/HAIscope" target="_blank" rel="noopener">Project repository ↗</a></p></article></div></section><section id="education">
         <div class="section-label"><h2>Education</h2></div>
         <div class="section-content entries compact">
           <article class="entry">
