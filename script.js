@@ -36,7 +36,7 @@
       .forEach((entry) => researchList.append(entry));
   }
 
-  if (researchList && researchEntries.length) sortResearch('asc');
+  if (researchList && researchEntries.length) sortResearch('desc');
 
   filterButtons.forEach((button) => {
     button.addEventListener('click', () => {
@@ -83,6 +83,28 @@
     });
   });
 
+  const condition = document.querySelector('#condition');
+  if (condition) {
+    function replay() {
+      const ends = condition.value === 'termination';
+      document.querySelector('#trigger').textContent = ends ? 'on termination' : 'on request';
+      document.querySelector('#verdict').textContent = ends
+        ? 'Yes. The return clause now explicitly requires the files to be returned on termination.'
+        : 'Not established. Termination applies to confidentiality. Returning files requires a request.';
+    }
+    condition.addEventListener('change', replay);
+    replay();
+  }
+
+  function showLinkedStudy() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.matches('#research-list .entry') && target.hidden) {
+      document.querySelector('[data-filter="all"]').click();
+      target.scrollIntoView();
+    }
+  }
+  window.addEventListener('hashchange', showLinkedStudy);
+  showLinkedStudy();
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const revealItems = [...document.querySelectorAll(
     '.avatar-section, .intro-copy, .details, .reading-intro, .page-index, .section-label, .prose, .news-list li, .research-tools, .entry, .reading-controls, .paper-item, footer'

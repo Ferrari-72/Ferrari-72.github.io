@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Chunfan Yao is an undergraduate researcher working on reliable AI agents, executable verification, and combinatorial optimization.">
+  <meta name="description" content="Chunfan Yao is an undergraduate researcher working on neuro-symbolic annotation, AI agents, and graph algorithms.">
   <meta name="theme-color" content="#f7f7f5">
   <title>Chunfan Yao</title>
-  <link rel="stylesheet" href="style.css?v=20261021-1">
+  <link rel="stylesheet" href="style.css?v=20261215">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -17,7 +17,7 @@
         <span class="name">Chunfan Yao</span>
       </a>
 
-      <nav aria-label="Primary navigation"><a href="#about">About</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#experience-projects">Experience & Projects</a><a href="reading/">Notes</a><a href="resume.pdf">CV</a></nav>
+      <nav aria-label="Primary navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="reading/">Notes</a><a href="resume.pdf?v=20261215">CV ↗</a></nav>
       <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
         <span aria-hidden="true">◐</span><span class="theme-label">Dark</span>
       </button>
@@ -36,69 +36,48 @@
           <div class="intro-copy">
             <p class="role">Undergraduate researcher in artificial intelligence</p>
             <h1>Chunfan Yao</h1>
-            <p class="lede">I am a B.Eng. student at HKUST(GZ), supported by a full-tuition scholarship, and a visiting undergraduate at UC Berkeley. My research interests include coding and research agents, neuro-symbolic AI, and automated algorithm discovery, with an emphasis on rigorous evaluation.</p>
+            <p class="lede">I study how to check the decisions AI systems make, from a label on a document to a bug report about a graph algorithm. I’m a third-year AI undergraduate at HKUST(GZ) and a visiting student at UC Berkeley for Fall 2026.</p>
 
             <div class="links" aria-label="Contact and profile links">
               <a href="mailto:cfyao_berk@berkeley.edu">Email</a>
               <a href="https://github.com/Ferrari-72" target="_blank" rel="noopener">GitHub</a>
-              <a href="resume.pdf" target="_blank" rel="noopener">CV</a>
+              <a href="resume.pdf?v=20261215" target="_blank" rel="noopener">CV</a>
               <a href="reading/">Reading</a>
             </div>
           </div>
 
-          <aside class="details" aria-label="Current affiliations and interests">
-            <div>
-              <h2>Affiliations</h2>
-              <p>HKUST(GZ)<br>UC Berkeley, Fall 2026</p>
-            </div>
-            <div>
-              <h2>Interests</h2>
-              <p>AI agents<br>AI4Science</p>
-            </div>
-            <div>
-              <h2>Honors</h2>
-              <p>Full Tuition Scholarship<br>HKUST(GZ)</p>
-            </div>
-            <div>
-              <h2>Location</h2>
-              <p>Berkeley, California<br>Guangzhou, China</p>
-            </div>
-          </aside>
+          
         </div>
       </section>
 
-      <nav class="page-index" aria-label="Page contents">
-        <p class="page-index-title">On this page</p>
-        <div class="page-index-links"><a href="#about"><span>01</span>About</a><a href="#publications"><span>02</span>Publications</a><a href="#research"><span>03</span>Research</a><a href="#experience"><span>04</span>Experience</a><a href="#projects"><span>05</span>Projects</a><a href="#honors"><span>06</span>Honors</a><a href="#competitions"><span>07</span>Competitions</a><a href="#education"><span>09</span>Education</a><a href="#news"><span>10</span>News</a></div>
-      </nav>
+      
 
       <section id="about">
         <div class="section-label"><h2>About</h2></div>
-        <div class="section-content prose">
-          <p>My research begins with a simple question: when an AI system proposes code, a mathematical construction, or a research result, what evidence should make us trust it?</p>
-          <p>I build evaluation environments and independent checks for reasoning-heavy tasks. In one line of work, I develop runners, certificate-based verifiers, and reproducible evaluation infrastructure for language models finding logical errors in combinatorial reductions. In another, I use graph search and tensor-based certification to study optimization gadgets for Rydberg-atom arrays.</p>
-          <p>I am particularly interested in coding and research agents, neuro-symbolic methods, algorithm discovery, and reproducible evaluation. I enjoy projects where theoretical structure and careful engineering reinforce one another.</p>
-        </div>
+        <div class="section-content prose"><p>My current project, <a href="#annoflow">AnnoFlow</a>, grew out of a practical problem. When a rule change fixes a label, how do we find the other labels it breaks? I build tools that let reviewers trace a decision to its evidence and replay proposed changes.</p>
+        <p>I also work on combinatorial optimization. In Prof. Jinguo Liu’s group, I built checks for graph transformations and tools for evaluating bugs reported by coding agents.</p></div>
       </section>
 
       <section id="news">
         <div class="section-label"><h2>News</h2></div>
         <div class="section-content">
           <ol class="news-list">
-            <li><time datetime="2026-09">Sep 2026</time><span>Visiting UC Berkeley for the Fall 2026 semester.</span></li>
-            <li><time datetime="2026">2026</time><span>Our verify-first AutoResearch workflow has generated 33 candidate reduction rules. This exploratory project is documented in Selected Projects.</span></li>
+            <li><time datetime="2026-12">Dec 2026</time><span>Built an <a href="#annoflow">AnnoFlow review prototype</a> for tracing decisions in contracts and medical research abstracts.</span></li>
+            <li><time datetime="2026-11">Nov 2026</time><span>Our <a href="#publications">preprint on maximum independent set</a> is on arXiv.</span></li>
+            <li><time datetime="2026-09">Sep 2026</time><span>Joined UC Berkeley for a semester on exchange.</span></li>
           </ol>
         </div>
       </section>
 
-      <section id="publications"><div class="section-label"><h2>Publications &amp; preprints</h2></div><div class="section-content entries compact"><article class="entry"><div class="entry-heading"><h3>Encoding Maximum Independent Set on Triangular Rydberg Atom Arrays with Uniform Detuning</h3><span>2026</span></div><p>Jinguo Liu, Xiwei Pan, Xian Wu, <strong>Chunfan Yao</strong></p><p class="meta">Prof. Jinguo Liu’s Group · HKUST(GZ)</p><p class="meta">arXiv:2611.39881 [quant-ph] · Preprint · November 29, 2026</p><p><a class="inline-link" href="https://arxiv.org/abs/2611.39881" target="_blank" rel="noopener">arXiv ↗</a> · <a class="inline-link" href="https://arxiv.org/pdf/2611.39881" target="_blank" rel="noopener">PDF ↗</a> · <a class="inline-link" href="https://github.com/isPANN/GadgetSearch.jl" target="_blank" rel="noopener">Related code ↗</a></p></article></div></section>
+      <section id="publications"><div class="section-label"><h2>Publications &amp; preprints</h2></div><div class="section-content entries compact"><article class="entry"><div class="entry-heading"><h3>Encoding Maximum Independent Set on Triangular Rydberg Atom Arrays with Uniform Detuning</h3><span>2026</span></div><p>Jinguo Liu, Xiwei Pan, Xian Wu, <strong>Chunfan Yao</strong> (co-first author)</p><p class="meta">Prof. Jinguo Liu’s Group · HKUST(GZ)</p><p class="meta">arXiv:2611.39881 [quant-ph] · Preprint · November 29, 2026</p><p><a class="inline-link" href="https://arxiv.org/abs/2611.39881" target="_blank" rel="noopener">arXiv ↗</a> · <a class="inline-link" href="https://arxiv.org/pdf/2611.39881" target="_blank" rel="noopener">PDF ↗</a> · <a class="inline-link" href="https://github.com/isPANN/GadgetSearch.jl" target="_blank" rel="noopener">Related code ↗</a></p></article></div></section>
       <section id="research">
-        <div class="section-label"><h2>Ongoing research</h2></div>
+        <div class="section-label"><h2>Research</h2></div>
         <div class="section-content">
           <div class="research-tools">
             <div class="research-tool-group" aria-label="Filter research by topic">
               <span>Topic</span>
               <button type="button" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" data-filter="annotation" aria-pressed="false">Annotation</button>
               <button type="button" data-filter="agents" aria-pressed="false">Agents</button>
               <button type="button" data-filter="verification" aria-pressed="false">Verification</button>
               <button type="button" data-filter="optimization" aria-pressed="false">Optimization</button>
@@ -109,7 +88,33 @@
               <button type="button" data-research-sort="desc" aria-pressed="true">Latest first</button>
             </div>
           </div>
-          <div class="entries" id="research-list" aria-live="polite"><article class="entry" data-topics="agents optimization" data-sequence="5"><div class="entry-heading"><h3>Tensor Network Heuristic Discovery</h3><span>2026–present</span></div><p class="meta">Automated algorithm discovery · Ongoing</p><p>I adapt OpenEvolve to investigate whether coding agents can discover reusable contraction and slicing algorithms under fixed planning and memory budgets. The public research snapshot includes independent scoring, development datasets, and reproducible experimental records; generalization remains under investigation.</p><p><a class="inline-link" href="https://github.com/Ferrari-72/tensor-network-heuristic-discovery" target="_blank" rel="noopener">Research repository ↗</a> · <a class="inline-link" href="https://github.com/Ferrari-72/tensor-network-heuristic-discovery/tree/main/openevolve" target="_blank" rel="noopener">OpenEvolve fork ↗</a> · <a class="inline-link" href="https://github.com/Ferrari-72/evolved-contraction-paths" target="_blank" rel="noopener">Earlier experiments ↗</a></p><ul class="tags"><li>OpenEvolve</li><li>Tensor networks</li><li>Algorithm discovery</li></ul></article><article class="entry" data-topics="agents verification" data-sequence="4"><div class="entry-heading"><h3>Neuro-Symbolic Annotation</h3><span>2026–present</span></div><p class="meta">Structured annotation · Ongoing</p><p>I investigate whether decomposing annotation guidelines into semantic predicates and executable symbolic rules improves annotation reliability. Current work compares direct model labeling with structured reasoning and deterministic rule execution.</p><p>Code currently private; access subject to availability.</p><ul class="tags"><li>Neuro-symbolic AI</li><li>Data annotation</li><li>Evaluation</li></ul></article>
+          <div class="entries" id="research-list" aria-live="polite">
+          <article class="entry" id="annoflow" data-topics="annotation verification" data-sequence="4">
+            <div class="entry-heading"><h3>AnnoFlow</h3><span>2026–present</span></div>
+            <p class="meta">Interactive review prototype · Research in progress</p>
+            <p>I built a platform for reviewing how a model turns text into labels. A reviewer can inspect the passage behind a fact, trace which rule used it, then edit the fact or rule and replay affected decisions. I track newly introduced errors alongside corrections.</p>
+            <div class="trace">
+              <div class="eyebrow">Interactive example · Synthetic contract</div>
+              <blockquote>“The recipient must return the files <mark id="trigger">on request</mark>. The duty of confidentiality survives termination.”</blockquote>
+              <label for="condition">Change the return condition</label>
+              <select id="condition"><option value="request">On request</option><option value="termination">On termination</option></select>
+              <p>Does termination alone require the files to be returned?</p>
+              <output id="verdict" for="condition" aria-live="polite">Not established. Termination applies to confidentiality. Returning files requires a request.</output>
+            </div>
+            <p>In a contract pilot, a rule revision left all examples in the initial review unchanged but introduced errors elsewhere. I’m investigating whether reviewers can locate these mistakes more accurately with the decision trace.</p>
+          </article>
+          <article class="entry" id="neuro-symbolic" data-topics="annotation verification" data-sequence="3">
+            <div class="entry-heading"><h3>Neuro-Symbolic Annotation</h3><span>2026</span></div>
+            <p class="meta">Completed baseline experiments · Error analysis</p>
+            <p>I compared direct labeling with a system that asks a model for individual facts and applies executable rules. On the same 200 examples, forcing yes-or-no answers improved exact agreement across four labels but lowered macro-F1. That trade-off led me to examine how missing evidence propagates through a rule.</p>
+          </article>
+          <article class="entry" id="haiscope" data-topics="annotation agents" data-sequence="2">
+            <div class="entry-heading"><h3>HAIscope</h3><span>2026</span></div>
+            <p class="meta">Human-supervised guideline revision · SocialTC pilot</p>
+            <p>I removed individual clauses from labeling guidelines and tested suggested repairs. In one 306-example trial, a revision fixed 23 labels for one agent on the first run and 10 on the second. Only two of the same examples were fixed both times. I now check whether a fix repeats on the same item.</p>
+            <p><a class="inline-link" href="https://github.com/Ferrari-72/HAIscope">Code ↗</a> · <a class="inline-link" href="https://github.com/Ferrari-72/HAIscope/blob/main/HAIscope%20机制验证进展报告.md">Pilot report (中文) ↗</a></p>
+          </article>
+          <article class="entry" data-topics="agents optimization" data-sequence="1"><div class="entry-heading"><h3>Tensor Network Heuristic Discovery</h3><span>2026–present</span></div><p class="meta">Automated algorithm discovery · Ongoing</p><p>I adapt OpenEvolve to investigate whether coding agents can discover reusable contraction and slicing algorithms under fixed planning and memory budgets. The public research snapshot includes independent scoring, development datasets, and reproducible experimental records; generalization remains under investigation.</p><p><a class="inline-link" href="https://github.com/Ferrari-72/tensor-network-heuristic-discovery" target="_blank" rel="noopener">Research repository ↗</a> · <a class="inline-link" href="https://github.com/Ferrari-72/tensor-network-heuristic-discovery/tree/main/openevolve" target="_blank" rel="noopener">OpenEvolve fork ↗</a> · <a class="inline-link" href="https://github.com/Ferrari-72/evolved-contraction-paths" target="_blank" rel="noopener">Earlier experiments ↗</a></p><ul class="tags"><li>OpenEvolve</li><li>Tensor networks</li><li>Algorithm discovery</li></ul></article>
           
 
           
@@ -164,7 +169,7 @@
             <p>I explored the problem-finding component of an automated research workflow for discovering combinatorial reduction rules. The system makes candidate mappings explicit through polynomial-time contracts, preserves counterexamples across propose–test–diagnose rounds, and separates generation from independent verification. It has produced 33 candidate rules so far; the project is presented here as an exploratory research prototype, not an ongoing publication effort.</p>
             <p><a class="inline-link" href="https://ferrari-72.github.io/reduction-impact-atlas/?v=2cd3712e" target="_blank" rel="noopener">Reduction Impact Atlas ↗</a> <span aria-hidden="true">·</span> <a class="inline-link" href="https://github.com/Ferrari-72/Ferrari-72.github.io/tree/main/reduction-impact-atlas/source" target="_blank" rel="noopener">Source code ↗</a> · Explore provisional reachability estimates for open reduction questions.</p>
             <ul class="tags" aria-label="Topics"><li>Research agents</li><li>Independent verification</li><li>Combinatorial reductions</li></ul>
-          <details style="margin-top:1rem"><summary>Explore the interactive Reduction Impact Atlas</summary><iframe title="Reduction Impact Atlas" src="reduction-impact-atlas/?v=2cd3712e" loading="lazy" style="width:100%;height:480px;border:1px solid currentColor;border-radius:8px;margin-top:12px" sandbox="allow-scripts allow-same-origin allow-popups"></iframe></details></article><article class="entry"><div class="entry-heading"><h3>HAIscope</h3><span>2026</span></div><p>An exploration of human-supervised multi-model annotation and iterative guideline revision. The approach did not meet my research expectations; the exploratory implementation and pilot documentation are retained for reference.</p><p><a class="inline-link" href="https://github.com/Ferrari-72/HAIscope" target="_blank" rel="noopener">Project repository ↗</a></p></article><article class="entry"><div class="entry-heading"><h3>Linux Kernel State Machine Extraction with LLMs</h3><span>2026</span></div><p class="meta">Tsinghua University · Exploratory research</p><p>Preliminary experiments indicated that existing coding models could successfully extract behavioral state machines from Linux kernel code. The exploration was discontinued because the original research question offered limited novelty beyond existing model capabilities.</p></article><h3>Engineering Projects</h3>
+          <details style="margin-top:1rem"><summary>Explore the interactive Reduction Impact Atlas</summary><iframe title="Reduction Impact Atlas" src="reduction-impact-atlas/?v=2cd3712e" loading="lazy" style="width:100%;height:480px;border:1px solid currentColor;border-radius:8px;margin-top:12px" sandbox="allow-scripts allow-same-origin allow-popups"></iframe></details></article><article class="entry"><div class="entry-heading"><h3>Linux Kernel State Machine Extraction with LLMs</h3><span>2026</span></div><p class="meta">Tsinghua University · Exploratory research</p><p>Preliminary experiments indicated that existing coding models could successfully extract behavioral state machines from Linux kernel code. The exploration was discontinued because the original research question offered limited novelty beyond existing model capabilities.</p></article><h3>Engineering Projects</h3>
           <article class="entry">
             <div class="entry-heading"><h3>F5-TTS: Few-Shot Mandarin Voice Cloning</h3><span>2025</span></div>
             <div class="entry-layout entry-layout--audio">
@@ -219,10 +224,10 @@
 
     <footer>
       <p>© 2026 Chunfan Yao.</p>
-      <p>Last updated December 2026.</p>
+      <p>Updated 15 December 2026.</p>
     </footer>
   </div>
   <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
-  <script src="script.js?v=20261008-3"></script>
+  <script src="script.js?v=20261215"></script>
 </body>
 </html>
