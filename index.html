@@ -17,7 +17,7 @@
         <span class="name">Chunfan Yao</span>
       </a>
 
-      <nav aria-label="Primary navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="reading/">Notes</a><a href="resume.pdf?v=20261215">CV ↗</a></nav>
+      <nav aria-label="Primary navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="reading/">Notes</a><a href="resume.pdf?v=20261215b">CV ↗</a></nav>
       <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
         <span aria-hidden="true">◐</span><span class="theme-label">Dark</span>
       </button>
@@ -36,12 +36,12 @@
           <div class="intro-copy">
             <p class="role">Undergraduate researcher in artificial intelligence</p>
             <h1>Chunfan Yao</h1>
-            <p class="lede">I study how to check the decisions AI systems make, from a label on a document to a bug report about a graph algorithm. I’m a third-year AI undergraduate at HKUST(GZ) and a visiting student at UC Berkeley for Fall 2026.</p>
+            <p class="lede">I build tools to check the code AI agents write and trace the decisions they make. I’m a third-year AI undergraduate at HKUST(GZ), spending Fall 2026 at UC Berkeley.</p>
 
             <div class="links" aria-label="Contact and profile links">
               <a href="mailto:cfyao_berk@berkeley.edu">Email</a>
               <a href="https://github.com/Ferrari-72" target="_blank" rel="noopener">GitHub</a>
-              <a href="resume.pdf?v=20261215" target="_blank" rel="noopener">CV</a>
+              <a href="resume.pdf?v=20261215b" target="_blank" rel="noopener">CV</a>
               <a href="reading/">Reading</a>
             </div>
           </div>
@@ -54,7 +54,8 @@
 
       <section id="about">
         <div class="section-label"><h2>About</h2></div>
-        <div class="section-content prose"><p>My current project, <a href="#annoflow">AnnoFlow</a>, grew out of a practical problem. When a rule change fixes a label, how do we find the other labels it breaks? I build tools that let reviewers trace a decision to its evidence and replay proposed changes.</p>
+        <div class="section-content prose"><p><a href="#rtl-selfplay">RTL Self-Play</a> asks what a passing test tells us about a code repair when that test also determines a learning reward.</p>
+        <p>In <a href="#annoflow">AnnoFlow</a>, I study a related question. When a rule change fixes a label, how do we find the other labels it breaks? I build tools that let reviewers trace a decision to its evidence and replay proposed changes.</p>
         <p>I also work on combinatorial optimization. In Prof. Jinguo Liu’s group, I built checks for graph transformations and tools for evaluating bugs reported by coding agents.</p></div>
       </section>
 
@@ -89,6 +90,12 @@
             </div>
           </div>
           <div class="entries" id="research-list" aria-live="polite">
+          <article class="entry" id="rtl-selfplay" data-topics="agents verification" data-sequence="5">
+            <div class="entry-heading"><h3>RTL Self-Play for Verilog Repair</h3><span>2026–present</span></div>
+            <p class="meta">Coding agents · Reinforcement learning · Baseline evaluation in progress</p>
+            <p>When two patches pass the same tests, do they implement the same behaviour? I’m studying how to turn simulation results into rewards for a pair of agents. One creates a repair task and the other tries to solve it.</p>
+            <p>I built a grader that restores the original tests in a fresh workspace and runs the proposed fix there. It records functional failures, timeouts and infrastructure errors separately. I’m now checking which test cases follow from the task description and which are useful only for diagnosis.</p>
+          </article>
           <article class="entry" id="annoflow" data-topics="annotation verification" data-sequence="4">
             <div class="entry-heading"><h3>AnnoFlow</h3><span>2026–present</span></div>
             <p class="meta">Interactive review prototype · Research in progress</p>
