@@ -1021,3 +1021,9 @@ html[data-theme="dark"] .page:has(#annoflow){--teal:#82d4c4}
 .gadget .gd-pick button[aria-pressed="true"]{border-color:var(--teal);color:var(--teal)}
 .gadget .gd-out{font:600 .86rem var(--sans);color:var(--ink);margin:.6rem 0 0}
 .gadget .gd-pick span{font:.82rem var(--sans);color:var(--muted)}
+.paperfig{display:block;background:#fff}
+.paperfig img{display:block;width:100%;height:auto}
+.paperfig figcaption{margin:.5rem 0 1rem}
+.paperfig figcaption:last-child{margin-bottom:0}
+.paperfig b{width:auto;font:inherit;font-weight:600}
+.paperfig.wide{margin-top:1.2rem}
