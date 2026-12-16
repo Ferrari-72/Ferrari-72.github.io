@@ -17,7 +17,7 @@
         <span class="name">Chunfan Yao</span>
       </a>
 
-      <nav aria-label="Primary navigation"><a href="#publications">Paper</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="reading/">Notes</a><a href="resume.pdf?v=20261215c">CV ↗</a></nav>
+      <nav aria-label="Primary navigation"><a href="#publications">Paper</a><a href="#research">Research</a><a href="#journey">Journey</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="reading/">Notes</a><a href="resume.pdf?v=20261216a">CV ↗</a></nav>
       <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
         <span aria-hidden="true">◐</span><span class="theme-label">Dark</span>
       </button>
@@ -36,12 +36,12 @@
           <div class="intro-copy">
             <p class="role">Undergraduate researcher in artificial intelligence</p>
             <h1>Chunfan Yao</h1>
-            <p class="lede">I work on graph algorithms and on ways to verify the code and decisions produced by AI agents. I’m a third-year AI undergraduate at HKUST(GZ), spending Fall 2026 at UC Berkeley.</p>
+            <p class="lede">I’m a third-year AI undergraduate at HKUST(GZ), spending Fall 2026 at UC Berkeley. I am still exploring research directions on purpose: AI tools let me prototype in a new field within weeks, and that has taught me where my own work matters most, namely deciding whether a result can be trusted. I work on graph algorithms and on ways to verify the code and decisions produced by AI agents.</p>
 
             <div class="links" aria-label="Contact and profile links">
               <a href="mailto:cfyao_berk@berkeley.edu">Email</a>
               <a href="https://github.com/Ferrari-72" target="_blank" rel="noopener">GitHub</a>
-              <a href="resume.pdf?v=20261215c" target="_blank" rel="noopener">CV</a>
+              <a href="resume.pdf?v=20261216a" target="_blank" rel="noopener">CV</a>
               <a href="reading/">Reading</a>
             </div>
           </div>
@@ -110,10 +110,9 @@
           </article>
           <article class="entry" id="haiscope" data-topics="annotation agents" data-sequence="2">
             <div class="entry-heading"><h3>HAIscope</h3><span>2026</span></div>
-            <p class="meta">Human-supervised guideline revision · SocialTC pilot</p>
-            <p>I removed individual clauses from labeling guidelines and tested suggested repairs. In one 306-example trial, a revision fixed 23 labels for one agent on the first run and 10 on the second. Only two of the same examples were fixed both times. I now check whether a fix repeats on the same item.</p>
-<figure class="pilot"><figcaption>Corrected labels · SocialTC W2 · Agent A · R-medium</figcaption><div><span>First run</span><i style="width:100%"></i><strong>23</strong></div><div><span>Second run</span><i style="width:43.47826086956522%"></i><strong>10</strong></div><div><span>Same items in both</span><i style="width:8.695652173913043%"></i><strong>2</strong></div></figure>
-            <p><a class="inline-link" href="https://github.com/Ferrari-72/HAIscope">Code ↗</a> · <a class="inline-link" href="https://github.com/Ferrari-72/HAIscope/blob/main/HAIscope%20机制验证进展报告.md">Pilot report (中文) ↗</a></p>
+            <p class="meta">LLM-driven guideline revision · Stopped</p>
+            <p>I tried to let language-model agents repair annotation guidelines, and I let the AI drive the iterations. After a few weeks the experiments had drifted away from my original question, and I could no longer audit how each result had been produced. I stopped the project. The lesson shaped everything after it: build the review system first, then run the experiment. That is why AnnoFlow exists.</p>
+            <p><a class="inline-link" href="https://github.com/Ferrari-72/HAIscope">Code ↗</a></p>
           </article>
           <article class="entry" data-topics="agents optimization" data-sequence="1"><div class="entry-heading"><h3>Tensor Network Heuristic Discovery</h3><span>2026–present</span></div><p class="meta">Automated algorithm discovery · Ongoing</p><p>I adapt OpenEvolve to investigate whether coding agents can discover reusable contraction and slicing algorithms under fixed planning and memory budgets. The public research snapshot includes independent scoring, development datasets, and reproducible experimental records; generalization remains under investigation.</p><p><a class="inline-link" href="https://github.com/Ferrari-72/tensor-network-heuristic-discovery" target="_blank" rel="noopener">Research repository ↗</a> · <a class="inline-link" href="https://github.com/Ferrari-72/tensor-network-heuristic-discovery/tree/main/openevolve" target="_blank" rel="noopener">OpenEvolve fork ↗</a> · <a class="inline-link" href="https://github.com/Ferrari-72/evolved-contraction-paths" target="_blank" rel="noopener">Earlier experiments ↗</a></p><ul class="tags"><li>OpenEvolve</li><li>Tensor networks</li><li>Algorithm discovery</li></ul></article>
           
@@ -123,6 +122,20 @@
           
 
           </div>
+        </div>
+      </section>
+
+      <section id="journey">
+        <div class="section-label"><h2>Research journey</h2></div>
+        <div class="section-content entries compact">
+          <p>Over the past year and a half I have run short pilots in several directions rather than settling early. Each one ended with a deliberate decision: continue, narrow the question, or stop. The common thread I found is verification: how to check that a result from a model, an agent or my own code is actually right.</p>
+          <article class="entry"><div class="entry-heading"><h3>Rydberg-atom gadgets</h3><span>2025 → paper</span></div><p class="meta">Continued · Prof. Jinguo Liu’s group</p><p>I implemented the alpha-tensor checks that decide whether a gadget can safely replace part of a graph. The work became a co-first-author preprint, now under review at IEEE TCAD.</p></article>
+          <article class="entry"><div class="entry-heading"><h3>LLM bug-finding benchmark</h3><span>2025–2026</span></div><p class="meta">Contributor · Prof. Jinguo Liu’s group</p><p>Agents claimed to find bugs in reductions; I built a checker that regenerates each instance so a claim is verified, not trusted. This is where “independent verification” became my habit.</p></article>
+          <article class="entry"><div class="entry-heading"><h3>Linux kernel state machines</h3><span>2026</span></div><p class="meta">Stopped · Prof. Jia Li’s group, Tsinghua</p><p>Early tests showed current models already extracted the state machines well, so the question had little room left. We closed it.</p></article>
+          <article class="entry"><div class="entry-heading"><h3>HAIscope → AnnoFlow</h3><span>2026</span></div><p class="meta">Stopped, then rebuilt</p><p>Letting the AI drive HAIscope made the experiments drift and become impossible to audit. I stopped, and built AnnoFlow as a review system first, to test my idea of breaking guidelines into small checkable predicates.</p></article>
+          <article class="entry"><div class="entry-heading"><h3>GIS workflow benchmark</h3><span>Nov–Dec 2026</span></div><p class="meta">Narrowed · with Prof. Lingbo Liu</p><p>A literature review showed recent work already covered the core idea. We narrowed the question to whether composable spatial patterns give measurable gains, and ran a small flood-siting pilot.</p></article>
+          <article class="entry"><div class="entry-heading"><h3>RTL self-play</h3><span>Oct 2026–present</span></div><p class="meta">Continuing · waiting for cluster time</p><p>During my exchange I read widely on coding and data agents, proposed this project to a hardware-design advisor at HKUST(GZ), and built the full pipeline. The RL runs are waiting for cluster access.</p></article>
+          <article class="entry"><div class="entry-heading"><h3>Where this is heading</h3><span>2027</span></div><p class="meta">Next</p><p>I want to learn rigorous methods for this question, such as program analysis and software testing, and to build tools that help people decide when to rely on an automated system and where to question it.</p></article>
         </div>
       </section>
 
@@ -225,7 +238,7 @@
 
     <footer>
       <p>© 2026 Chunfan Yao.</p>
-      <p>Updated 15 December 2026.</p>
+      <p>Updated 16 December 2026.</p>
     </footer>
   </div>
   <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
