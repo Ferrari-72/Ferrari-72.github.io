@@ -1006,3 +1006,18 @@ html[data-theme="dark"] .page:has(#annoflow){--teal:#82d4c4}
 .pilot div{display:grid;grid-template-columns:9em 1fr 2em;gap:.4rem;align-items:center;margin-top:.5rem}
 .pilot i{height:9px;background:var(--teal)}.pilot strong{text-align:right}
 @media(max-width:760px){.feature-grid{grid-template-columns:1fr;gap:1rem}.gadget{max-width:420px}.worklinks{gap:.8rem 1rem}}
+
+/* interactive gadget figure */
+.gadget .gv circle{fill:var(--surface);stroke-width:2.5}
+.gadget .gv.b circle{stroke:var(--teal)}
+.gadget .gv.i circle{stroke:#bb7731}
+.gadget .gv text{fill:var(--teal);font-family:var(--sans);font-weight:600}
+.gadget .gv.b.on circle{fill:var(--teal)}
+.gadget .gv.b.on text{fill:var(--surface)}
+.gadget .gv.i.on circle{fill:#bb7731}
+.gadget > div:first-child > span{font-size:1.2rem;color:var(--muted)}
+.gadget .gd-pick{justify-content:flex-start;gap:.4rem;margin-top:.9rem;font:.82rem var(--sans);color:var(--muted);flex-wrap:wrap}
+.gadget .gd-pick button{font:600 .8rem var(--sans);padding:.25rem .6rem;border:1px solid var(--line);background:transparent;color:inherit;border-radius:4px;cursor:pointer}
+.gadget .gd-pick button[aria-pressed="true"]{border-color:var(--teal);color:var(--teal)}
+.gadget .gd-out{font:600 .86rem var(--sans);color:var(--ink);margin:.6rem 0 0}
+.gadget .gd-pick span{font:.82rem var(--sans);color:var(--muted)}
