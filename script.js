@@ -98,6 +98,7 @@
 
   function showLinkedStudy() {
     const target = document.getElementById(location.hash.slice(1));
+    if (target?.id === 'atlas') target.open = true;
     if (target?.matches('#research-list .entry') && target.hidden) {
       document.querySelector('[data-filter="all"]').click();
       target.scrollIntoView();
